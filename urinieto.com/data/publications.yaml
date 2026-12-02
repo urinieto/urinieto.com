@@ -487,6 +487,7 @@ sections:
         year: 2015
         address: Austin, TX, USA
         pdf: "https://proceedings.scipy.org/articles/Majora-7b98e3ed-003.pdf"
+        code: "https://github.com/librosa/librosa"
         bibtex_type: inproceedings
 
 
