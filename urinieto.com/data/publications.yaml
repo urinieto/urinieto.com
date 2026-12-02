@@ -510,6 +510,17 @@ sections:
         bibtex_type: inproceedings
         award: "Best Poster Presentation"
 
+      - key: humphrey2014jams
+        title: "JAMS: A JSON Annotated Music Specification for Reproducible MIR Research"
+        authors: "Eric J. Humphrey, Justin Salamon, Oriol Nieto, Jon Forsyth, Rachel M. Bittner, Juan Pablo Bello"
+        venue: "Proc. of the 15th International Society for Music Information Retrieval Conference (ISMIR)"
+        year: 2014
+        address: "Taipei, Taiwan"
+        pages: "591-596"
+        pdf: "https://archives.ismir.net/ismir2014/paper/000355.pdf"
+        code: "https://github.com/marl/jams"
+        bibtex_type: inproceedings
+
       - key: nieto2014perceptual
         title: "Identifying Polyphonic Patterns from Audio Recordings Using Music Segmentation Techniques"
         authors: "Oriol Nieto, Morwaread M. Farbood"
