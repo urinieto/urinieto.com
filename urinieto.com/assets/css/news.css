@@ -145,6 +145,7 @@
 /* ---- Random Mica photo (home) ---- */
 .home-mica {
   margin-top: 40px;
+  padding-bottom: 14px; /* a bit of room above the divider line */
 }
 .mica-figure {
   margin: 16px 0 0;

@@ -26,6 +26,10 @@ posts_since: "2026-01-01"
 footer: "🌱 This is where the news begins. For older stuff, check out the [Blog](/blog/), the [Archive](/posts/), and my [Publications](/publications/)."
 
 items:
+  - date: "2026-12-03"
+    emoji: "🎓"
+    text: "Served on the PhD defense committee of [Enric Gusó](https://scholar.google.com/citations?user=8pt7Y1EAAAAJ) at the [Music Technology Group](https://www.upf.edu/web/mtg) (UPF) in Barcelona. Thesis: *Improving the Ecological Validity of Synthetic Datasets for Deep Neural Network-based Audio Processing*."
+
   - date: "2026-11-11"
     emoji: "🔊"
     text: "My team presented **Project Sound Bender** at the **Adobe MAX 2026** Sneaks: describe a sound, pull it out of a finished mix, and shape it in real time on an interactive canvas. [Watch the video](https://video.tv.adobe.com/v/3508313)."
