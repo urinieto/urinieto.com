@@ -34,6 +34,15 @@ sections:
     id: "peer-reviewed"
     entries:
       # --- 2027 ---
+      - key: yang2027soundingboxes
+        title: "SoundingBoxes: What, When, and Where Sounds Occur in Videos"
+        authors: "Mengyu Yang, Oriol Nieto, Johannes Imort, Anqi Yang, Zhiwen Cao, Naji Khosravan, James Hays, Justin Salamon, Bryan Russell, Prem Seetharaman"
+        venue: "(under review at CVPR)"
+        year: 2027
+        bibtex_type: inproceedings
+        arxiv: "https://arxiv.org/abs/2612.17343"
+        demo: "https://soundingboxes.github.io/"
+
       - key: morais2027foleyforge
         title: "FoleyForge: Free-form, Controllable, Rectified-flow Editing of Sound Effects"
         authors: "Giovana Morais, Hugo Flores García, Prem Seetharaman, Johannes Imort, Justin Salamon, Magdalena Fuentes, Oriol Nieto"

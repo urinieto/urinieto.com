@@ -26,6 +26,10 @@ posts_since: "2026-01-01"
 footer: "🌱 This is where the news begins. For older stuff, check out the [Blog](/blog/), the [Archive](/posts/), and my [Publications](/publications/)."
 
 items:
+  - date: "2026-12-10"
+    emoji: "📦"
+    text: "New preprint: [SoundingBoxes](/publications/#pub-yang2027soundingboxes) (under review at CVPR 2027), a single model that captions, timestamps, transcribes, and localizes every sound in a video: what, when, and where sounds occur. [Project page](https://soundingboxes.github.io/)."
+
   - date: "2026-12-03"
     emoji: "🎓"
     text: "Served on the PhD defense committee of [Enric Gusó](https://scholar.google.com/citations?user=8pt7Y1EAAAAJ) at the [Music Technology Group](https://www.upf.edu/web/mtg) (UPF) in Barcelona. Thesis: *Improving the Ecological Validity of Synthetic Datasets for Deep Neural Network-based Audio Processing*."
