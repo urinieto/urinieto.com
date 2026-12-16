@@ -29,10 +29,23 @@
                 <figcaption>This is Mica. Refresh the page for another Mica.</figcaption>
             </figure>
             <script>
+                /* Random Mica photo, never the same one twice in a row on refresh.
+                   The last photo is remembered in this tab's history entry
+                   (history.state): it survives a reload, but it is not a cookie or
+                   localStorage, nothing is sent anywhere, and it's gone when the
+                   tab closes. */
                 (function () {
                     var img = document.getElementById("mica-photo");
                     var photos = JSON.parse(img.getAttribute("data-photos"));
-                    img.src = photos[Math.floor(Math.random() * photos.length)];
+                    var state = (history.state && typeof history.state === "object") ? history.state : {};
+                    var choices = photos.filter(function (p) { return p !== state.mica; });
+                    if (!choices.length) choices = photos;
+                    var pick = choices[Math.floor(Math.random() * choices.length)];
+                    img.src = pick;
+                    try {
+                        state.mica = pick;
+                        history.replaceState(state, "");
+                    } catch (e) { /* history unavailable: still shows a random photo */ }
                 })();
             </script>
         </div>
