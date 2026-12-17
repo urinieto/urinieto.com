@@ -99,6 +99,7 @@ sections:
         address: "Detroit, MI, USA"
         bibtex_type: inproceedings
         arxiv: "https://arxiv.org/abs/2608.08349"
+        video: "https://www.youtube.com/watch?v=DGrZWGyAX2c"
 
       - key: serra2026crossroads
         title: "AI and Music at a Crossroads: The Role of the Music Information Retrieval (MIR) Community in Shaping Trustworthy, Open, and Culturally Inclusive Music-AI"
@@ -299,6 +300,7 @@ sections:
         arxiv: "https://arxiv.org/abs/2308.09089"
         bibtex_type: inproceedings
         demo: "https://juliawilkins.github.io/sound-effects-retrieval-from-video/"
+        video: "https://www.youtube.com/watch?v=oxzpYHdrpko"
 
       - key: nieto2023efficient
         title: "Efficient Spoken Language Recognition via Multilabel Classification"
@@ -357,6 +359,7 @@ sections:
         year: 2021
         address: "Toronto, Canada"
         arxiv: "https://arxiv.org/abs/2010.16030"
+        video: "https://www.youtube.com/watch?v=neSXEJ5tP2Q"
         bibtex_type: inproceedings
 
       # --- 2020 ---
@@ -826,6 +829,33 @@ sections:
         video: "https://www.youtube.com/watch?v=DWzlf0ZYoIA"
         bibtex_type: misc
 
+      - key: nieto2024hampton
+        title: "Behind the ISMIR 2024 Logo: A Conversation with Justin Hampton"
+        authors: "Blair Kaneshiro, Oriol Nieto"
+        venue: "ISMIR 2024 (interview)"
+        year: 2024
+        address: "Virtual"
+        video: "https://www.youtube.com/watch?v=NuQJdrlljtA"
+        bibtex_type: misc
+
+      - key: nieto2023ismir2024
+        title: "Presenting ISMIR 2024"
+        authors: "Oriol Nieto"
+        venue: "24th International Society for Music Information Retrieval Conference (ISMIR)"
+        year: 2023
+        address: "Milan, Italy"
+        video: "https://www.youtube.com/watch?v=5vuySwKXBd0"
+        bibtex_type: misc
+
+      - key: nieto2021magnimind
+        title: "Deep Embeddings and Section Fusion for Music Segmentation"
+        authors: "Oriol Nieto"
+        venue: "Magnimind Academy"
+        year: 2021
+        address: "Virtual"
+        video: "https://www.youtube.com/watch?v=k9V5myNV4Vo"
+        bibtex_type: misc
+
       - key: nieto2021wimir
         title: "Overview, Challenges, and Applications of Audio-based Music Structure Analysis"
         authors: "Oriol Nieto"
@@ -835,22 +865,22 @@ sections:
         slides: "https://ccrma.stanford.edu/~urinieto/MARL/publications/20211025-WiMIRWorkshop.pdf"
         bibtex_type: misc
 
-      - key: nieto2020globalai
-        title: "Music Recommendation with Waveform-based Architectures"
+      - key: nieto2021adobemeetup
+        title: "Premiere Pro: Music, Video, Moxie (panel)"
         authors: "Oriol Nieto"
-        venue: "4th Global AI Conference"
-        year: 2020
-        address: "Santa Clara, CA, USA"
-        slides: "https://ccrma.stanford.edu/~urinieto/MARL/publications/Nieto-20200121-GlobalAI.pdf"
+        venue: "Adobe Video Community Meet-up"
+        year: 2021
+        address: "Virtual"
+        video: "https://www.youtube.com/watch?v=bn5MOAYVy2M"
         bibtex_type: misc
 
-      - key: nieto2019upf
-        title: "Spectral Analysis and Detection of Extreme Vocal Effects (with CNNs)"
+      - key: nieto2020sigopt
+        title: "Modeling in Place: A Panel Discussion on Modeling Remotely (panel)"
         authors: "Oriol Nieto"
-        venue: "Research Seminar. Universitat Pompeu Fabra"
-        year: 2019
-        address: "Barcelona, Spain"
-        slides: "https://ccrma.stanford.edu/~urinieto/MARL/publications/Nieto-ExtremeVocalEffects-UPF.pdf"
+        venue: "SigOpt"
+        year: 2020
+        address: "Virtual"
+        video: "https://www.youtube.com/watch?v=ucGxkYEC6R8"
         bibtex_type: misc
 
       - key: nieto2019brazil
@@ -869,16 +899,7 @@ sections:
         year: 2019
         address: "San Francisco, CA, USA"
         slides: "https://ccrma.stanford.edu/~urinieto/MARL/publications/Nieto-USF-DataScience.pdf"
-        bibtex_type: misc
-
-      - key: nieto2018dlbcn
-        title: "Recommending Music with Waveform Architectures at Scale"
-        authors: "Oriol Nieto"
-        venue: "Deep Learning Barcelona Symposium. Pompeu Fabra University"
-        year: 2018
-        address: "Barcelona, Spain"
-        slides: "https://ccrma.stanford.edu/~urinieto/MARL/publications/Nieto-DLBCN18.pdf"
-        video: "https://www.youtube.com/watch?v=yMq_VMu-7nM"
+        video: "https://www.youtube.com/watch?v=wz9cKElg33w"
         bibtex_type: misc
 
       - key: nieto2017coldstart
@@ -917,15 +938,6 @@ sections:
         pdf: "https://ccrma.stanford.edu/~urinieto/MARL/publications/20161204-UPFSeminar.pdf"
         bibtex_type: misc
 
-      - key: nieto2016stanford
-        title: "Deep Learning for Large Scale Music Recommendation"
-        authors: "Oriol Nieto"
-        venue: "Biostat Seminar. Stanford University"
-        year: 2016
-        address: "Stanford, CA, USA"
-        pdf: "https://ccrma.stanford.edu/~urinieto/MARL/publications/Nieto-20161020-BiostatSeminar.pdf"
-        bibtex_type: misc
-
       - key: nieto2014cogmir
         title: "Multiple Annotations and Subjectivity in the Identification of Segment Boundaries in Music"
         authors: "Oriol Nieto, Morwaread M. Farbood"
@@ -951,6 +963,7 @@ sections:
         year: 2013
         address: "Toronto, ON, Canada"
         pdf: "https://ccrma.stanford.edu/~urinieto/MARL/publications/NietoBelloFarbood-CogMIR2013.pdf"
+        video: "https://www.youtube.com/watch?v=bRVjUMX4YLk"
         bibtex_type: misc
 
       - key: nieto2013upf
