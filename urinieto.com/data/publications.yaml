@@ -52,15 +52,6 @@ sections:
         arxiv: "https://arxiv.org/abs/2611.08695"
         demo: "https://giovana-morais.github.io/2027_icassp_foleyforge_demo/"
 
-      - key: chen2027crossedit
-        title: "CrossEdit: Cross-Modal Training Enables Rich Audio-Visual Editing"
-        authors: "William Chen, Prem Seetharaman, Ke Chen, Oriol Nieto, Kevin Duarte, Siddharth Srinivasan Iyer, Mamshad Nayeem Rizve, Zhiwen Cao, Shinji Watanabe, Yuanjun Xiong, Jianming Zhang, Zeyu Jin, Justin Salamon"
-        venue: "(under review at ICLR)"
-        year: 2027
-        bibtex_type: inproceedings
-        arxiv: "https://arxiv.org/abs/2610.10264"
-        demo: "https://wanchichen.github.io/crossedit/"
-
       - key: wen2027promptsepspeaker
         title: "PromptSep-Speaker: Generative Target Speaker Extraction via Multimodal Prompting and Semantic Alignment"
         authors: "Yutong Wen, Ke Chen, Prem Seetharaman, Haonan Chen, Oriol Nieto, Paris Smaragdis, Justin Salamon, Zeyu Jin"
@@ -69,6 +60,15 @@ sections:
         bibtex_type: inproceedings
         arxiv: "https://arxiv.org/abs/2610.23066"
         demo: "https://yutongwen.github.io/PromptSep-Speaker/"
+
+      - key: chen2027crossedit
+        title: "CrossEdit: Cross-Modal Training Enables Rich Audio-Visual Editing"
+        authors: "William Chen, Prem Seetharaman, Ke Chen, Oriol Nieto, Kevin Duarte, Siddharth Srinivasan Iyer, Mamshad Nayeem Rizve, Zhiwen Cao, Shinji Watanabe, Yuanjun Xiong, Jianming Zhang, Zeyu Jin, Justin Salamon"
+        venue: "(under review at ICLR)"
+        year: 2027
+        bibtex_type: inproceedings
+        arxiv: "https://arxiv.org/abs/2610.10264"
+        demo: "https://wanchichen.github.io/crossedit/"
 
       # --- 2026 ---
       - key: kumar2026tac
