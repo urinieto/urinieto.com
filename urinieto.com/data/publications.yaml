@@ -28,10 +28,10 @@ highlight_author: "Oriol Nieto"
 
 sections:
   # ===========================================================================
-  # PEER REVIEWED ARTICLES
+  # UNDER REVIEW
   # ===========================================================================
-  - name: "Peer Reviewed Articles"
-    id: "peer-reviewed"
+  - name: "Under Review"
+    id: "under-review"
     entries:
       # --- 2027 ---
       - key: yang2027soundingboxes
@@ -70,6 +70,12 @@ sections:
         arxiv: "https://arxiv.org/abs/2610.10264"
         demo: "https://wanchichen.github.io/crossedit/"
 
+  # ===========================================================================
+  # PEER REVIEWED ARTICLES
+  # ===========================================================================
+  - name: "Peer Reviewed Articles"
+    id: "peer-reviewed"
+    entries:
       # --- 2026 ---
       - key: kumar2026tac
         title: "TAC: Timestamped Audio Captioning"
